@@ -92,7 +92,7 @@ LoadTester/
 
 ## Author
 
-Markus Jupe. See [RELEASE.md](RELEASE.md) for the version history.
+Markus Jupe. See the [releases page](../../releases) for the version history.
 
 ## License
 
