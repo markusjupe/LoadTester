@@ -1,0 +1,41 @@
+Load Tester - Freeware License
+
+Copyright (c) 2026 Markus Jupe. All rights reserved.
+
+1. Grant of license
+   Load Tester ("the Software") is provided free of charge. You may download,
+   install, and use the Software for any purpose, including commercial use,
+   without paying a fee.
+
+2. Redistribution
+   You may redistribute the Software in its original, unmodified form,
+   including the single-file executable, provided that:
+   a) the full text of this license and the copyright notice are included;
+   b) no fee is charged for the Software itself. You may not sell it, or
+      bundle it with a paid product as a paid add-on.
+
+3. Restrictions
+   You may not:
+   a) modify, translate, or create derivative works of the Software, or
+      distribute modified versions, without written permission from the author;
+   b) remove or alter copyright notices or this license;
+   c) reverse engineer, decompile, or disassemble the Software, except where
+      applicable law explicitly permits this despite this restriction.
+
+4. Use responsibility
+   The Software sends HTTP requests to the addresses you enter. You are
+   responsible for testing only systems you own or are authorized to test.
+   Running load tests against third-party services without permission may
+   violate their terms and applicable law.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM,
+   OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+
+6. Termination
+   This license terminates automatically if you breach any of its terms. Upon
+   termination, you must delete all copies of the Software in your possession.

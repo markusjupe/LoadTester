@@ -93,3 +93,7 @@ LoadTester/
 ## Author
 
 Markus Jupe. See [RELEASE.md](RELEASE.md) for the version history.
+
+## License
+
+Load Tester is freeware. It is free to download and use, including commercially, but it is not open source. Redistribution is allowed only in its unmodified form and without charge. See [LICENSE](LICENSE) for the full terms.
