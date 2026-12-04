@@ -244,7 +244,7 @@ sealed class MainForm : Form
         footer.Controls.Add(status);
         footer.Controls.Add(new Label
         {
-            Text = $"Version {version}  ·  Author: {Application.CompanyName}",
+            Text = $"Version {version}",
             AutoSize = true, Dock = DockStyle.Right, ForeColor = Theme.Muted,
         });
 

@@ -90,9 +90,9 @@ LoadTester/
 - Responses are read in full, so throughput reflects the actual body transfer.
 - The tester runs from a single machine. Very high concurrency can be limited by that machine's network and CPU, not only by the target server. Run it from a host with enough capacity, and only against systems you are allowed to test.
 
-## Author
+## Version history
 
-Markus Jupe. See the [releases page](../../releases) for the version history.
+See the [releases page](../../releases) for the version history.
 
 ## License
 

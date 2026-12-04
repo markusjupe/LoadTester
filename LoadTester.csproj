@@ -13,11 +13,9 @@
 
     <!-- Version info shown in the exe's file properties and in the app's footer -->
     <Version>1.1.0</Version>
-    <Authors>Markus Jupe</Authors>
-    <Company>Markus Jupe</Company>
     <Product>Load Tester</Product>
     <Description>HTTP load and bandwidth tester</Description>
-    <Copyright>© 2026 Markus Jupe</Copyright>
+    <Copyright>© 2026 Load Tester project</Copyright>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
 </Project>
