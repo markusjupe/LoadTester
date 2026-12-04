@@ -9,6 +9,7 @@
     <SelfContained>false</SelfContained>
     <PublishSingleFile>true</PublishSingleFile>
     <DebugType>embedded</DebugType>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
 
     <!-- Version info shown in the exe's file properties and in the app's footer -->
     <Version>1.1.0</Version>
